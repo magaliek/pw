@@ -1,6 +1,5 @@
 import "./globals.css";
-import Navbar from "@/components/nav";
-
+import Nav from '@/components/Nav';
 
 
 export const metadata = {
@@ -15,8 +14,8 @@ export default function RootLayout({
 }) {
     return (
         <html lang="en">
-        <body className="min-h-screen bg-gray-800">
-        <Navbar/>
+        <body className="min-h-screen bg-[#110207] min-w-[320px]">
+        <Nav/>
         {children}
         </body>
         </html>
